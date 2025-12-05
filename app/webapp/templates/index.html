@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Обучение C++ • WebApp</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>📘 Обучение C++</h1>
+    <p class="sub">Комфортное и удобное обучение вместе с нами</p>
+  </header>
+
+  <main>
+    <section id="home" class="cards">
+      <button class="big" id="btn-topics">
+        <span class="big-title">Темы</span>
+        <span class="big-desc">Читай теорию по разделам курса C++</span>
+      </button>
+      <button class="big" id="btn-tests">
+        <span class="big-title">Тесты</span>
+        <span class="big-desc">Проверь себя по выбранной теме</span>
+      </button>
+      <button class="big" id="btn-stats">
+        <span class="big-title">Статистика</span>
+        <span class="big-desc">Следи за прогрессом и результатами</span>
+      </button>
+    </section>
+
+    <section id="topics" class="panel hidden">
+      <h2>Темы для изучения</h2>
+      <div id="topics-list" class="list"></div>
+      <article id="topic-content" class="content"></article>
+      <button id="back-home-1" class="back-main">Главное меню</button>
+    </section>
+
+    <section id="tests" class="panel hidden">
+      <h2>Выбор теста по теме</h2>
+      <div id="tests-list" class="list"></div>
+      <button id="back-home-2" class="back-main">Главное меню</button>
+    </section>
+
+    <section id="quiz" class="panel hidden">
+      <h2 id="quiz-title"></h2>
+      <div id="quiz-body"></div>
+      <div id="quiz-footer"></div>
+    </section>
+
+    <section id="stats" class="panel hidden">
+      <h2>Ваша статистика</h2>
+      <div id="stats-body" class="stat-box">
+        <div>Загрузка...</div>
+      </div>
+      <button id="back-home-3" class="back-main">Главное меню</button>
+    </section>
+
+    
+  </main>
+
+  <footer><small>Telegram WebApp • C++ Tutor</small></footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
